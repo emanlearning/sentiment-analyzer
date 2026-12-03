@@ -16,7 +16,7 @@ for filepath in filepaths:
     positivity.append(score["pos"])
     negativity.append(score["neg"])
 
-dates = [name.strip(f"diary/\ ").strip(".txt") for name in filepaths]
+dates = [name.strip(f"diary\\ ").strip(".txt") for name in filepaths]
 
 st.subheader("Positivity")
 pos_figure = px.line(x=dates, y=positivity, labels={"x": "Date", "y": "Positivity"})
